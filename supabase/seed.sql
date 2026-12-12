@@ -1,0 +1,16 @@
+-- =====================================================================
+-- SEED DATA (OPSIONAL) - untuk mengisi contoh kategori & testing cepat
+-- =====================================================================
+-- Catatan: karena tabel `users` terhubung ke auth.users, Anda TIDAK bisa
+-- insert user langsung lewat SQL biasa. Buat akun contoh lewat halaman
+-- /register di aplikasi (sebagai Pembeli & sebagai Penjual), baru
+-- setelah itu jalankan bagian produk contoh di bawah dengan mengganti
+-- 'PASTE_ID_PENJUAL_DI_SINI' dengan id_user penjual yang baru dibuat
+-- (lihat di Table Editor > users).
+
+-- Contoh: insert beberapa produk untuk penjual tertentu
+-- insert into public.produk (penjual_id, nama_product, deskripsi, harga, stok, kategori, gambar_product, status_product)
+-- values
+-- ('PASTE_ID_PENJUAL_DI_SINI', 'Smartwatch Pro Series 7', 'Smartwatch dengan heart rate monitor, GPS, waterproof IP68.', 2499000, 45, 'Elektronik', 'https://images.unsplash.com/photo-1523275335684-37898b6baf30', 'tersedia'),
+-- ('PASTE_ID_PENJUAL_DI_SINI', 'Wireless Noise Cancelling Headphones', 'Headphone bluetooth dengan noise cancelling premium.', 1850000, 12, 'Elektronik', 'https://images.unsplash.com/photo-1505740420928-5e560c06d30e', 'tersedia'),
+-- ('PASTE_ID_PENJUAL_DI_SINI', 'Minimalist Leather Wallet', 'Dompet kulit asli, desain minimalis.', 350000, 0, 'Fashion', 'https://images.unsplash.com/photo-1627123424574-724758594e93', 'habis');
