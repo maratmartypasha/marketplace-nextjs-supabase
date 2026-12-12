@@ -112,7 +112,7 @@ Pastikan **Node.js versi 18 atau lebih baru** sudah terpasang.
 
 ```bash
 # 1. Masuk ke folder project
-cd maratmart-marketplace-nextjs-supabase
+cd marketplace-nextjs-supabase
 
 # 2. Install semua dependency
 npm install
