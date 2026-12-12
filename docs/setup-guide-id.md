@@ -11,7 +11,7 @@ masuk.
 ## 1. Struktur Folder
 
 ```
-maratmart-marketplace-nextjs-supabase/
+marketplace-nextjs-supabase/
 ├── app/                          # Setiap folder = 1 halaman (Next.js App Router)
 │   ├── page.tsx                  # Landing Page ("/")
 │   ├── layout.tsx                # Layout utama (head, font, background)
